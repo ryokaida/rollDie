@@ -13,7 +13,7 @@ alias roll='python path/to/the/repo/rollDie/rollDie.py $1 $2 $2'
 ```
 4. You are now able to use your new alias to roll DnD dice in your terminal.  If you want to see more details about your rolls, please enable debug logging by adding `debug` to your command line arguments.
 
-## Example alias calls
+## Example Alias Calls
 - `roll 1d20 +3`
 - `roll 2d4 -1`
 - `roll 3d6`
